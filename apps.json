@@ -3,9 +3,48 @@
   "identifier": "com.astra.photos.ios.source",
   "sourceURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-photos-ios-feed/main/apps.json",
   "subtitle": "Astra Photos iPhone development builds",
-  "description": "Astra Photos for iPhone. The first development build is pending.",
+  "description": "Astra Photos for iPhone. Connect to a self-hosted library and select photos for backup testing. Unsigned IPA for sideloading.",
   "website": "https://github.com/PaoloGiuliano/astra-photos-ios-feed",
   "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-photos-ios-feed/main/icon.png",
   "tintColor": "#28836E",
-  "apps": []
+  "apps": [
+    {
+      "name": "Astra Photos",
+      "bundleIdentifier": "com.astra.photos.ios",
+      "developerName": "Astra",
+      "subtitle": "Self-hosted photo library",
+      "localizedDescription": "Astra Photos for iPhone. Connect to a self-hosted library and select photos for backup testing. Unsigned IPA for sideloading.",
+      "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-photos-ios-feed/main/icon.png",
+      "tintColor": "#28836E",
+      "category": "photo-video",
+      "version": "0.0.1",
+      "versionDate": "2026-12-19T23:23:44Z",
+      "versionDescription": "Test the Astra Photos server connection and review selected iPhone photos locally. Transfers are not enabled in this build.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.1-b1/AstraPhotos-unsigned.ipa",
+      "size": 107249,
+      "sha256": "5d1632f1f381b1fff4698e292a6b5fe641355a4e1a414bdcc851a894356069b9",
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "0.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-19T23:23:44Z",
+          "localizedDescription": "Test the Astra Photos server connection and review selected iPhone photos locally. Transfers are not enabled in this build.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.1-b1/AstraPhotos-unsigned.ipa",
+          "size": 107249,
+          "sha256": "5d1632f1f381b1fff4698e292a6b5fe641355a4e1a414bdcc851a894356069b9",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": [
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "Connect to your Astra Photos server."
+          }
+        ]
+      }
+    }
+  ]
 }
