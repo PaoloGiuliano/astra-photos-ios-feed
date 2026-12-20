@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-photos-ios-feed/main/icon.png",
       "tintColor": "#28836E",
       "category": "photo-video",
-      "version": "0.0.2",
-      "versionDate": "2026-12-20T03:18:35Z",
-      "versionDescription": "Pair with Astra Photos 0.5.0 over Tailscale HTTPS. Send selected JPEG and PNG stills, confirm checksums and identify repeats. Some formats are converted. Keep originals.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.2-b3/AstraPhotos-unsigned.ipa",
-      "size": 148354,
-      "sha256": "945e700057acbce79fdf747b78474f2c599ed333b8ba3077e71a13263038c53c",
+      "version": "0.0.3",
+      "versionDate": "2026-12-20T03:49:23Z",
+      "versionDescription": "Send unedited originals in resumable chunks. Requires an originals-capable server. Live Photos transfer as two files. Keep your originals.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.3-b4/AstraPhotos-unsigned.ipa",
+      "size": 160663,
+      "sha256": "62ef143d3cb09f6ce6692e2b54baba61a284722eace098a854dc0e08be225a66",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.3",
+          "buildVersion": "4",
+          "date": "2026-12-20T03:49:23Z",
+          "localizedDescription": "Send unedited originals in resumable chunks. Requires an originals-capable server. Live Photos transfer as two files. Keep your originals.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.3-b4/AstraPhotos-unsigned.ipa",
+          "size": 160663,
+          "sha256": "62ef143d3cb09f6ce6692e2b54baba61a284722eace098a854dc0e08be225a66",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.2",
           "buildVersion": "3",
@@ -52,6 +62,10 @@
           {
             "name": "LocalNetwork",
             "usageDescription": "Connect to your Astra Photos server."
+          },
+          {
+            "name": "PhotoLibrary",
+            "usageDescription": "Astra reads the unedited original files you select for transfer to your server."
           }
         ]
       }
