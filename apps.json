@@ -18,21 +18,21 @@
       "tintColor": "#28836E",
       "category": "photo-video",
       "version": "0.0.2",
-      "versionDate": "2026-12-20T00:29:58Z",
+      "versionDate": "2026-12-20T03:18:35Z",
       "versionDescription": "Pair with Astra Photos 0.5.0 over Tailscale HTTPS. Send selected JPEG and PNG stills, confirm checksums and identify repeats. Some formats are converted. Keep originals.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.2-b2/AstraPhotos-unsigned.ipa",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.2-b3/AstraPhotos-unsigned.ipa",
       "size": 148354,
-      "sha256": "90b5618c16c05a469ba487890aa51e981fa828f228ef45e4dba2926851d15e63",
+      "sha256": "945e700057acbce79fdf747b78474f2c599ed333b8ba3077e71a13263038c53c",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "0.0.2",
-          "buildVersion": "2",
-          "date": "2026-12-20T00:29:58Z",
+          "buildVersion": "3",
+          "date": "2026-12-20T03:18:35Z",
           "localizedDescription": "Pair with Astra Photos 0.5.0 over Tailscale HTTPS. Send selected JPEG and PNG stills, confirm checksums and identify repeats. Some formats are converted. Keep originals.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.2-b2/AstraPhotos-unsigned.ipa",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.2-b3/AstraPhotos-unsigned.ipa",
           "size": 148354,
-          "sha256": "90b5618c16c05a469ba487890aa51e981fa828f228ef45e4dba2926851d15e63",
+          "sha256": "945e700057acbce79fdf747b78474f2c599ed333b8ba3077e71a13263038c53c",
           "minOSVersion": "17.0"
         },
         {
