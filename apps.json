@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-photos-ios-feed/main/icon.png",
       "tintColor": "#28836E",
       "category": "photo-video",
-      "version": "0.0.7",
-      "versionDate": "2026-12-20T16:40:30Z",
-      "versionDescription": "Redesigned navigation with Library, Albums and Search. Manual upload now opens as a focused sheet with transfer activity. Photos use adaptive date-taken ordering, refreshes preserve the last working thumbnail grid and transient thumbnail requests retry safely. Requires Astra server 0.9.0.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.7-b8/AstraPhotos-unsigned.ipa",
-      "size": 441804,
-      "sha256": "ca62a4285d7468fb1a42579c6e75f12238cac908f8af0c07fb60ade4cd775079",
+      "version": "0.0.8",
+      "versionDate": "2026-12-21T14:19:42Z",
+      "versionDescription": "Back up original photos, videos and Live Photo resources with a persistent queue, exact duplicate checks, Wi-Fi and charging controls, selected albums and scheduled background work. Sort and filter your whole library, search people and places, and update favorites and albums. Install Astra server 0.11.1 first. Auto backup is optional and iOS controls background timing.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.8-b9/AstraPhotos-unsigned.ipa",
+      "size": 698898,
+      "sha256": "1a3ccbd9a2b715d9c92904c9b4f409e1836b92fe9c78516f835137287c716905",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.8",
+          "buildVersion": "9",
+          "date": "2026-12-21T14:19:42Z",
+          "localizedDescription": "Back up original photos, videos and Live Photo resources with a persistent queue, exact duplicate checks, Wi-Fi and charging controls, selected albums and scheduled background work. Sort and filter your whole library, search people and places, and update favorites and albums. Install Astra server 0.11.1 first. Auto backup is optional and iOS controls background timing.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-photos-ios-feed/releases/download/v0.0.8-b9/AstraPhotos-unsigned.ipa",
+          "size": 698898,
+          "sha256": "1a3ccbd9a2b715d9c92904c9b4f409e1836b92fe9c78516f835137287c716905",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.7",
           "buildVersion": "8",
@@ -104,8 +114,12 @@
             "usageDescription": "Connect to your Astra Photos server."
           },
           {
+            "name": "PhotoLibraryAdd",
+            "usageDescription": "Save an original you choose from your Astra library to Photos."
+          },
+          {
             "name": "PhotoLibrary",
-            "usageDescription": "Astra reads the unedited original files you select for transfer to your server."
+            "usageDescription": "Choose originals for manual upload or automatically back up eligible photos and videos to your Astra account."
           }
         ]
       }
